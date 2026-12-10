@@ -79,29 +79,25 @@ author_profile: true
   letter-spacing: 0.03em;
 }
 
-/* ── Mobile responsive: stats bar on one row ── */
+/* ── Mobile responsive ── */
 @media (max-width: 768px) {
+  /* author card above the hero repeats the same info — hide it on the home page */
+  .sidebar { display: none !important; }
+  .hero { padding: 24px 18px 20px; margin-bottom: 20px; }
+  .hero h1 { font-size: 1.6rem; }
+  .hero .role { font-size: 0.95rem; line-height: 1.4; }
+  .hero .location { font-size: 0.8rem; line-height: 1.45; margin-bottom: 16px; }
+  .hero-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .hero-btns a { text-align: center; padding: 10px 8px; white-space: nowrap; }
   .stats-bar {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overflow-y: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 10px;
-    padding-bottom: 8px;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
+    margin-bottom: 24px;
   }
-  .stat-card {
-    flex: 0 0 auto;
-    min-width: 100px;
-    padding: 12px 14px;
-    scroll-snap-align: start;
-  }
-  .stat-card .num {
-    font-size: 1.4rem;
-  }
-  .stat-card .label {
-    font-size: 0.7rem;
-  }
+  .stat-card { min-width: 0; padding: 12px 10px; }
+  .stat-card .num { font-size: 1.4rem; }
+  .stat-card .label { font-size: 0.68rem; }
 }
 
 /* ── Section titles ── */
